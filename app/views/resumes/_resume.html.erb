@@ -1,0 +1,12 @@
+<div id="<%= dom_id resume %>">
+  <div>
+    <strong>Name:</strong>
+    <%= resume.name %>
+  </div>
+
+  <div>
+    <strong>File:</strong>
+    <%= link_to resume.file.filename, resume.file if resume.file.attached? %>
+  </div>
+
+</div>
